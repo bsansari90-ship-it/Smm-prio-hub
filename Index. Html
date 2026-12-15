@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SMM Pro Hub</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f6fb;color:#172033}
+header{background:#111827;color:white;padding:20px;text-align:center}
+header h1{margin:0;color:#60a5fa}
+nav{display:flex;justify-content:center;gap:18px;padding:15px;background:#1f2937;flex-wrap:wrap}
+nav a{color:white;text-decoration:none}
+.hero{text-align:center;padding:55px 15px;background:linear-gradient(135deg,#172554,#2563eb);color:white}
+.hero h2{font-size:32px}
+.btn{display:inline-block;background:#2563eb;color:white;padding:12px 22px;border-radius:8px;text-decoration:none;border:0}
+.services{padding:30px 15px;text-align:center}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;max-width:1000px;margin:auto}
+.card{background:white;padding:22px;border-radius:12px;box-shadow:0 3px 12px #0001}
+.card h3{color:#2563eb}
+.price{font-size:21px;font-weight:bold}
+section{scroll-margin-top:15px}
+.contact{background:#e5e7eb;padding:30px;text-align:center}
+footer{background:#111827;color:white;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<header>
+<h1>SMM PRO HUB</h1>
+<p>Professional Social Media Marketing</p>
+</header>
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#payment">Payment</a>
+<a href="#contact">Contact</a>
+</nav>
+<section class="hero" id="home">
+<h2>Grow Your Social Media Presence</h2>
+<p>Promote your brand and reach a real audience.</p>
+<a class="btn" href="#services">Explore Services</a>
+</section>
+<section class="services" id="services">
+<h2>Our Services</h2>
+<div class="cards">
+<div class="card">
+<h3>YouTube Promotion</h3>
+<p>Campaigns to help your videos reach interested viewers.</p>
+<p class="price">₹299 onwards</p>
+</div>
+<div class="card">
+<h3>Instagram Promotion</h3>
+<p>Promote your profile and Reels to a relevant audience.</p>
+<p class="price">₹199 onwards</p>
+</div>
+<div class="card">
+<h3>Facebook Promotion</h3>
+<p>Promote your Page and business content.</p>
+<p class="price">₹199 onwards</p>
+</div>
+<div class="card">
+<h3>Telegram Promotion</h3>
+<p>Discoverability campaigns for public channels.</p>
+<p class="price">₹149 onwards</p>
+</div>
+</div>
+</section>
+<section class="contact" id="payment">
+<h2>Payment Information</h2>
+<p>UPI ID: 8490906034@ptsbi</p>
+<p>Submit your payment reference to the administrator for verification.</p>
+</section>
+<section class="contact" id="contact">
+<h2>Contact Us</h2>
+<p>For orders and support, contact our administrator.</p>
+</section>
+<footer>
+<p>© 2026 SMM Pro Hub. All rights reserved.</p>
+</footer>
+</body>
+</html>
