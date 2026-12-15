@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMM Pro Hub - Login</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<style>
+body{font-family:Arial;background:#101827;color:white;display:grid;place-items:center;min-height:100vh;margin:0}
+.box{background:#1e293b;padding:28px;border-radius:16px;width:85%;max-width:360px}
+input,button{width:100%;padding:13px;margin:9px 0;border:0;border-radius:8px;box-sizing:border-box}
+button{background:#2563eb;color:white;font-weight:bold}
+h2{text-align:center}
+</style>
+</head>
+<body>
+<div class="box">
+<h2>SMM Pro Hub</h2>
+<h3>Create Account / Login</h3>
+<input id="email" type="email" placeholder="Email address">
+<input id="password" type="password" placeholder="Password">
+<button onclick="signup()">Sign Up</button>
+<button onclick="login()">Login</button>
+<p id="message"></p>
+</div>
+<script>
+async function signup(){
+const email=document.getElementById('email').value;
+const password=document.getElementById('password').value;
+const {error}=await supabaseClient.auth.signUp({email,password});
+document.getElementById('message').textContent=error?error.message:'Account created. Check your email to confirm.';
+}
+async function login(){
+const email=document.getElementById('email').value;
+const password=document.getElementById('password').value;
+const {error}=await supabaseClient.auth.signInWithPassword({email,password});
+document.getElementById('message').textContent=error?error.message:'Login successful!';
+}
+</script>
+</body>
+</html>
+Add customer login and signup page
